@@ -68,3 +68,4 @@ AMOUNT_IN=0.0033
 BUY_SLIPPAGE=10
 ```
 
+`If you have any some question with this project, feel free to reach out.`
